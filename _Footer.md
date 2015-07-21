@@ -1,1 +1,1 @@
-By Sane and Oberheim
+Friend Computer is your friend and protector. Don't allow the mutants and secret societies tell you otherwise!
