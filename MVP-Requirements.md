@@ -1,5 +1,3 @@
-# Welcome to the ParanoiaSmil wiki!
-
 # Requirements
 
 ## Troubleshooters
