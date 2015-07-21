@@ -1,5 +1,3 @@
-# MVP Requirements
-
 ## Troubleshooters
 - All messages are sent to the computer
 - Troubleshooters can send messages between each other using:
