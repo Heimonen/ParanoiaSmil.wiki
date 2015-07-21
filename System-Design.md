@@ -11,12 +11,12 @@ A console application which acts as a subscriber to client messages, parses them
 ##Troubleshooter Client
 **OberSane.Smil.TroubleshooterClient**
 
-The troubleshooters communicate with the master programmer using a console application. It encapsulates no other functionality than sending and displaying simple text messages.
+The troubleshooters communicate with the computer (High Programmer) using a console application. It encapsulates no other functionality than sending and displaying simple text messages.
 
 ***
 
-##Master Programmer Client
-**OberSane.Smil.MasterProgrammerClient**
+##High Programmer Client
+**OberSane.Smil.HighProgrammerClient**
 
 A ModernUI WPF application with advanced administrative features.
 
